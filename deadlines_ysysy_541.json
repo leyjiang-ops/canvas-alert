@@ -1,18 +1,6 @@
 {
   "_meta": {
-    "last_stream_check": "2026-11-29T15:55:25.351004+00:00"
-  },
-  "quiz_82848": {
-    "id": "quiz_82848",
-    "raw_id": 82848,
-    "course_id": 94144,
-    "course": "自动控制原理",
-    "title": "Survey on the Final Lab Session",
-    "type": "Quiz",
-    "due": "2026-11-29T15:59:00Z",
-    "remind_at": "2026-11-29T13:59:00+00:00",
-    "reminded": true,
-    "submitted": false
+    "last_stream_check": "2026-11-29T16:00:22.156175+00:00"
   },
   "assignment_441846": {
     "id": "assignment_441846",
