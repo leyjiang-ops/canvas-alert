@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "last_stream_check": "2026-12-13T15:56:05.827130+00:00"
+    "last_stream_check": "2026-12-13T16:06:06.104068+00:00"
   },
   "assignment_443093": {
     "id": "assignment_443093",
@@ -13,17 +13,5 @@
     "remind_at": "2026-12-14T13:59:59+00:00",
     "reminded": false,
     "submitted": true
-  },
-  "assignment_443435": {
-    "id": "assignment_443435",
-    "raw_id": 443435,
-    "course_id": 94144,
-    "course": "自动控制原理",
-    "title": "Homework2",
-    "type": "作业",
-    "due": "2026-12-13T15:59:59Z",
-    "remind_at": "2026-12-13T13:59:59+00:00",
-    "reminded": true,
-    "submitted": false
   }
 }
