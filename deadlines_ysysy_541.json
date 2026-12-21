@@ -1,29 +1,5 @@
 {
   "_meta": {
-    "last_stream_check": "2026-12-21T04:20:56.641011+00:00"
-  },
-  "assignment_445994": {
-    "id": "assignment_445994",
-    "raw_id": 445994,
-    "course_id": 94123,
-    "course": "能源实验I",
-    "title": "pre-lab assignment 5",
-    "type": "作业",
-    "due": "2026-12-23T00:00:00Z",
-    "remind_at": "2026-12-22T22:00:00+00:00",
-    "reminded": false,
-    "submitted": false
-  },
-  "quiz_83422": {
-    "id": "quiz_83422",
-    "raw_id": 83422,
-    "course_id": 94123,
-    "course": "能源实验I",
-    "title": "pre-lab assignment 5",
-    "type": "Quiz",
-    "due": "2026-12-23T00:00:00Z",
-    "remind_at": "2026-12-22T22:00:00+00:00",
-    "reminded": false,
-    "submitted": false
+    "last_stream_check": "2026-12-21T04:21:57.626530+00:00"
   }
 }
