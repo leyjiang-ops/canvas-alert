@@ -12,7 +12,7 @@
     "due": "2026-12-23T00:00:00Z",
     "remind_at": "2026-12-22T22:00:00+00:00",
     "reminded": false,
-    "submitted": false
+    "submitted": true
   },
   "quiz_83422": {
     "id": "quiz_83422",
@@ -24,6 +24,6 @@
     "due": "2026-12-23T00:00:00Z",
     "remind_at": "2026-12-22T22:00:00+00:00",
     "reminded": false,
-    "submitted": false
+    "submitted": true
   }
 }
