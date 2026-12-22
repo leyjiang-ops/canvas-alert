@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "last_stream_check": "2026-12-22T21:55:50.179862+00:00"
+    "last_stream_check": "2026-12-22T22:00:53.206454+00:00"
   },
   "assignment_445994": {
     "id": "assignment_445994",
@@ -11,7 +11,7 @@
     "type": "作业",
     "due": "2026-12-23T00:00:00Z",
     "remind_at": "2026-12-22T22:00:00+00:00",
-    "reminded": false,
+    "reminded": true,
     "submitted": true
   },
   "quiz_83422": {
@@ -23,7 +23,7 @@
     "type": "Quiz",
     "due": "2026-12-23T00:00:00Z",
     "remind_at": "2026-12-22T22:00:00+00:00",
-    "reminded": false,
-    "submitted": false
+    "reminded": true,
+    "submitted": true
   }
 }
