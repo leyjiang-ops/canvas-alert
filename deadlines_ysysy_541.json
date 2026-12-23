@@ -1,5 +1,17 @@
 {
   "_meta": {
     "last_stream_check": "2026-12-23T13:10:55.621453+00:00"
+  },
+  "assignment_446500": {
+    "id": "assignment_446500",
+    "raw_id": 446500,
+    "course_id": 94144,
+    "course": "自动控制原理",
+    "title": "Homework3",
+    "type": "作业",
+    "due": "2027-01-03T15:59:59Z",
+    "remind_at": "2027-01-03T13:59:59+00:00",
+    "reminded": false,
+    "submitted": false
   }
 }
