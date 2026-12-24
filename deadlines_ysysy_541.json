@@ -13,5 +13,29 @@
     "remind_at": "2027-01-03T13:59:59+00:00",
     "reminded": false,
     "submitted": false
+  },
+  "assignment_444893": {
+    "id": "assignment_444893",
+    "raw_id": 444893,
+    "course_id": 93983,
+    "course": "新型电力系统",
+    "title": "Homework 5",
+    "type": "作业",
+    "due": "2027-01-03T15:59:59Z",
+    "remind_at": "2027-01-03T13:59:59+00:00",
+    "reminded": false,
+    "submitted": false
+  },
+  "assignment_444894": {
+    "id": "assignment_444894",
+    "raw_id": 444894,
+    "course_id": 93983,
+    "course": "新型电力系统",
+    "title": "lab 5",
+    "type": "作业",
+    "due": "2026-12-28T15:59:59Z",
+    "remind_at": "2026-12-28T13:59:59+00:00",
+    "reminded": false,
+    "submitted": false
   }
 }
