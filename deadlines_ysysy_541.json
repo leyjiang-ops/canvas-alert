@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "last_stream_check": "2026-12-28T13:55:36.946188+00:00"
+    "last_stream_check": "2026-12-28T14:00:34.753503+00:00"
   },
   "assignment_446500": {
     "id": "assignment_446500",
@@ -35,7 +35,7 @@
     "type": "作业",
     "due": "2026-12-28T15:59:59Z",
     "remind_at": "2026-12-28T13:59:59+00:00",
-    "reminded": false,
+    "reminded": true,
     "submitted": true
   },
   "assignment_447187": {
@@ -47,7 +47,7 @@
     "type": "作业",
     "due": "2026-12-28T15:59:59Z",
     "remind_at": "2026-12-28T13:59:59+00:00",
-    "reminded": false,
+    "reminded": true,
     "submitted": false
   }
 }
